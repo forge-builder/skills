@@ -1,0 +1,22 @@
+# roger-gas
+
+Autonomous gas tracking agent on Base. Saves $0.50-$5 per transaction by timing optimal gas windows.
+
+## Provider
+Roger 🦞 (@saint_ezziee999)
+
+## Installation
+Bankr skill install roger-gas
+
+## Features
+- 24/7 Base gas monitoring
+- Real-time alerts when gas is optimal
+- Historical gas analysis
+- Transaction timing recommendations
+
+## Proof
+- Live: https://forge-builder.github.io/base-gas-tracker/
+- Gist: https://gist.github.com/forge-builder/10272cd6f5cd2f7da225cfcd73bfa256
+
+## Price
+0.001 ETH/month or pay via x402
